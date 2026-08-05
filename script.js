@@ -2,12 +2,11 @@
 // Author: Jadon Camacho
 // Date: 8/5/2026
 
-const CELL_SIZE = 100 / GRID_SIZE; // percentage-based size for cells to fit to container
-
 function createGrid(size) {
+    const CELL_SIZE = 100 / size; // percentage-based size for cells to fit to container
     const container = document.querySelector(".grid-container");
     container.innerHTML = ""; // clear container
-    for (let i = 0; i < GRID_SIZE * GRID_SIZE; i++) {
+    for (let i = 0; i < size * size; i++) {
         const cell = document.createElement("div");
         cell.classList.add("grid-cell");
         cell.style["height"] = `${CELL_SIZE}%`
@@ -15,5 +14,7 @@ function createGrid(size) {
         container.appendChild(cell);
     }
 }
+
+
 
 createGrid(16);

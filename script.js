@@ -2,6 +2,10 @@
 // Author: Jadon Camacho
 // Date: 8/5/2026
 
+
+// function to create a grid of variable size
+// fills container of fixed size evenly
+// params: size
 function createGrid(size) {
     const CELL_SIZE = 100 / size; // percentage-based size for cells to fit to container
     const container = document.querySelector(".grid-container");
@@ -16,5 +20,15 @@ function createGrid(size) {
 }
 
 
+const slider = document.querySelector(".slider");
+const sliderVal = document.querySelector(".slider-val");
 
-createGrid(16);
+sliderVal.textContent = slider.value; // display default val
+createGrid(slider.value); // create grid at default val
+slider.addEventListener("input", () => {
+    sliderVal.textContent = slider.value;
+    createGrid(slider.value);
+})
+
+
+

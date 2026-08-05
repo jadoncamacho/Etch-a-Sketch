@@ -2,8 +2,21 @@
 
 body {
     display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.slider-container {
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
+    padding: 25px;
+}
+
+.slider-val {
+    font-size: 16px;
 }
 
 .grid-container {

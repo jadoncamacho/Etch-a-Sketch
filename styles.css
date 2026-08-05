@@ -20,6 +20,7 @@ body {
 }
 
 .grid-container {
+    border: 2px solid black;
     height: 600px;
     width: 600px;
     display: flex;
@@ -28,5 +29,4 @@ body {
 
 .grid-cell {
     box-sizing: border-box;
-    border: 1px solid grey;
 }

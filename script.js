@@ -5,6 +5,7 @@
 
 // function to create a grid of variable size
 // fills container of fixed size evenly
+// adds event listener to fill background color of cell on mouse hover
 // params: size
 function createGrid(size) {
     const CELL_SIZE = 100 / size; // percentage-based size for cells to fit to container
@@ -16,10 +17,15 @@ function createGrid(size) {
         cell.style["height"] = `${CELL_SIZE}%`
         cell.style["width"] = `${CELL_SIZE}%`
         container.appendChild(cell);
+
+        // draw on mouse hover
+        cell.addEventListener("mousemove", () => {
+            cell.style["background-color"] = "black";
+        });
     }
 }
 
-
+// GRID SIZING
 const slider = document.querySelector(".slider");
 const sliderVal = document.querySelector(".slider-val");
 
@@ -29,6 +35,5 @@ slider.addEventListener("input", () => {
     sliderVal.textContent = slider.value;
     createGrid(slider.value);
 })
-
 
 

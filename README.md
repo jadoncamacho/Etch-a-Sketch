@@ -5,3 +5,4 @@
 ## Practice Concepts:
 - Vanilla JavaScript
     - DOM manipulation
+    

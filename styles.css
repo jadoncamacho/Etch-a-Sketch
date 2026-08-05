@@ -1,1 +1,19 @@
 /* CSS Stylesheet */
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.grid-container {
+    height: 600px;
+    width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.grid-cell {
+    box-sizing: border-box;
+    border: 1px solid grey;
+}
